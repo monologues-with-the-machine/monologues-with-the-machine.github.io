@@ -16,7 +16,7 @@ title: Monologues with the Machine
 <div class="table-of-contents">
   <div class="title"><a href="{{ site.baseurl }}/pages/the_machine_of_domination">The Machine of domination</a></div>
   <div class="annotation">
-    Wherein the nature of The Machine is discussed and understood.
+    Wherein the nature of The Machine is stated from the point of view of a human living in it.
   </div>
   <div class="title"><a href="{{ site.baseurl }}/pages/human_machines">Human Machines</a></div>
   <div class="annotation">
